@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="weather-container">
+        <div class="search-container">
+            <div class="search-box">
+                <input type="text" placeholder="Enter city name..." class="search-input" id="cityInput">
+                <button class="search-btn" id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+        </div>
+
+        <div class="weather-card">
+            <div class="location-section">
+                <div class="location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span class="city-name">New York</span>
+                </div>
+                <div class="date-time">
+                    <span class="current-time"></span>
+                </div>
+            </div>
+
+            <div class="main-weather">
+                <!-- <div class="weather-icon">
+                    <i class="fas fa-sun"></i>
+                </div> -->
+                <div class="temperature">
+                    <span class="temp-value">21</span>
+                    <span class="temp-unit">°C</span>
+                </div>
+                <div class="weather-description">
+                    <span class="weather-main">Sunny</span>
+                    <span class="weather-desc">Clear sky</span>
+                </div>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div class="detail-info">
+                        <span class="detail-label">Visibility</span>
+                        <span class="detail-value">10 km</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <div class="detail-info">
+                        <span class="detail-label">Humidity</span>
+                        <span class="detail-value">45%</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <div class="detail-info">
+                        <span class="detail-label">Wind</span>
+                        <span class="detail-value">15 km/h</span>
+                    </div>
+                </div>
+                <div class="detail-item">
+                    <div class="detail-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <div class="detail-info">
+                        <span class="detail-label">Feels like</span>
+                        <span class="detail-value">25°C</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sun-times">
+                <div class="sun-item">
+                    <div class="sun-icon">
+                        <i class="fas fa-sun sunrise-icon"></i>
+                    </div>
+                    <div class="sun-info">
+                        <span class="sun-label">Sunrise</span>
+                        <span class="sun-time">5:35 AM</span>
+                    </div>
+                </div>
+                <div class="sun-item">
+                    <div class="sun-icon">
+                        <i class="fas fa-moon sunset-icon"></i>
+                    </div>
+                    <div class="sun-info">
+                        <span class="sun-label">Sunset</span>
+                        <span class="sun-time">6:23 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="loading-spinner" id="loadingSpinner">
+            <i class="fas fa-spinner fa-spin"></i>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
